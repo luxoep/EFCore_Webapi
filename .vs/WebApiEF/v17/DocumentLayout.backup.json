@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "K:\\CSharp\\CSharpWebapi\\WebApiEF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80766B74-B122-4879-91E8-1895F171A6ED}|WebApiEF.csproj|k:\\csharp\\csharpwebapi\\webapief\\controllers\\compareorderlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80766B74-B122-4879-91E8-1895F171A6ED}|WebApiEF.csproj|solutionrelative:controllers\\compareorderlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompareOrderListController.cs",
+              "DocumentMoniker": "K:\\CSharp\\CSharpWebapi\\WebApiEF\\Controllers\\CompareOrderListController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CompareOrderListController.cs",
+              "ToolTip": "K:\\CSharp\\CSharpWebapi\\WebApiEF\\Controllers\\CompareOrderListController.cs",
+              "RelativeToolTip": "Controllers\\CompareOrderListController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T14:08:52.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
